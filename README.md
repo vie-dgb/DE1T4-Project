@@ -1,4 +1,3 @@
 # DE1T4-Project
 demo video on youtube https://www.youtube.com/shorts/Vfx1LHA_Xq4
-
-if any question, send me via email dgb0728@gmail.com
+download full project here: https://drive.google.com/drive/folders/1Y35szN6KpdtPftcWCFehoNI5XDfXMmLg
